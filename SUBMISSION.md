@@ -2,8 +2,8 @@
 
 **Candidate Name:** Dhruv Kumar
 **Institution & Roll Identifier:** VIT Bhopal University | 23BCE10117
-**GitHub Repository Link:** [URL]
-**Target Commit Hash:** [SHA]
+**GitHub Repository Link:** https://github.com/druvetron/yubi-challenge-voice-agent-safety
+**Target Commit Hash:** 23ba5098fbc526a6a1b1e746a66029ee63fcaab3
 
 *---*
 ## 1. Problem Definition
