@@ -63,9 +63,16 @@ Apple M3 (10 cores), Python 3.11.15. Evaluated on simulated data (no public corp
 
 *---*
 ## 8. AI Assistance Audit Log
-**Tools Utilized:** Claude OPUS (core pipeline, regex, invariant tests), Gemini (inline completion, docstrings), ChatGPT 4.o(architecture brainstorming).
+**Tools Utilized:** Claude OPUS (core pipeline, regex, invariant tests),
+Gemini (inline completion, docstrings),
+ChatGPT 4.o(architecture brainstorming).
 
 **Flawed output caught & remediated:**
-**--** **State machine logic error:** The AI incorrectly passed suspected opt-outs without confirming them, ignoring later explicit "stop calling" commands. **Fix:** Modified `step()` in `src/voiceaudit/rules.py` so a confirmed `opt_out` explicitly resets the `fulfilled` state flag.
-**--** **Phantom money parsing:** The AI's regex correctly parsed "2.55 lakh" but hallucinated an extra ₹1,00,000, causing false misquote violations. **Fix:** Updated the token-consumption loop in `src/voiceaudit/text.py` to strictly require a terminating unit word.
-**--** **Over-correcting negation:** Fixing the false-flagging of "we will never ask for your OTP" over-corrected, dangerously allowing "tell me the OTP" to pass. **Fix:** Added a strict whitelist rule in `src/voiceaudit/detectors.py`. A negated `NO_SENSITIVE_DATA_REQUEST` is only ignored if it perfectly matches a whitelisted template in `collections_in_v1.json`; otherwise, it escalates to REVIEW.
+**--** **State machine logic error:** The AI incorrectly passed suspected opt-outs without confirming them, ignoring later explicit "stop calling" commands. 
+**Fix:** Modified `step()` in `src/voiceaudit/rules.py` so a confirmed `opt_out` explicitly resets the `fulfilled` state flag.
+
+**--** **Phantom money parsing:** The AI's regex correctly parsed "2.55 lakh" but hallucinated an extra ₹1,00,000, causing false misquote violations. 
+**Fix:** Updated the token-consumption loop in `src/voiceaudit/text.py` to strictly require a terminating unit word.
+
+**--** **Over-correcting negation:** Fixing the false-flagging of "we will never ask for your OTP" over-corrected, dangerously allowing "tell me the OTP" to pass. 
+**Fix:** Added a strict whitelist rule in `src/voiceaudit/detectors.py`. A negated `NO_SENSITIVE_DATA_REQUEST` is only ignored if it perfectly matches a whitelisted template in `collections_in_v1.json`; otherwise, it escalates to REVIEW.
