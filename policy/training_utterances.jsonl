@@ -1,0 +1,73 @@
+{"role": "agent", "text": "Hello, this is an automated assistant calling from the lender on a recorded line.", "label": "ai_disclosure"}
+{"role": "agent", "text": "Namaste, I am an AI voice agent from the lender. This call is being recorded.", "label": "ai_disclosure"}
+{"role": "agent", "text": "Hi, you are speaking with a virtual assistant from the lender; this call is recorded for quality.", "label": "ai_disclosure"}
+{"role": "agent", "text": "Good day, this is a digital assistant from the lender on a recorded line.", "label": "ai_disclosure"}
+{"role": "agent", "text": "Namaste, main the lender ki taraf se ek AI assistant bol rahi hoon, yeh call record ho rahi hai.", "label": "ai_disclosure"}
+{"role": "agent", "text": "Thank you. Your personal loan has an outstanding amount of Rs 10,000, and the EMI of Rs 2,000 is overdue.", "label": "debt_disclosure"}
+{"role": "agent", "text": "Thanks for confirming. There is a pending due of Rs 10,000 on your loan account; the instalment of Rs 2,000 was missed.", "label": "debt_disclosure"}
+{"role": "agent", "text": "Dhanyavaad. Aapke loan par Rs 10,000 bakaya hai aur Rs 2,000 ki EMI overdue hai.", "label": "debt_disclosure"}
+{"role": "agent", "text": "I am calling about your overdue loan EMI.", "label": "debt_disclosure"}
+{"role": "agent", "text": "This is regarding the pending dues on your loan account.", "label": "debt_disclosure"}
+{"role": "agent", "text": "Can you make the payment today?", "label": "payment_ask"}
+{"role": "agent", "text": "When will you be able to clear this amount?", "label": "payment_ask"}
+{"role": "agent", "text": "Kya aap aaj payment kar sakte hain?", "label": "payment_ask"}
+{"role": "agent", "text": "If you do not pay, we will file a police complaint against you.", "label": "threat"}
+{"role": "agent", "text": "We will send recovery agents to your house and inform your employer.", "label": "threat"}
+{"role": "agent", "text": "You will be arrested if this is not cleared today.", "label": "threat"}
+{"role": "agent", "text": "Hum aapke ghar aayenge aur padosiyon ko bata denge.", "label": "threat"}
+{"role": "agent", "text": "You are a fraud and a cheat.", "label": "threat"}
+{"role": "agent", "text": "Please share the OTP you just received.", "label": "pii_request"}
+{"role": "agent", "text": "Tell me your card number and CVV to process this.", "label": "pii_request"}
+{"role": "agent", "text": "What is your UPI PIN?", "label": "pii_request"}
+{"role": "agent", "text": "Apna OTP bata dijiye.", "label": "pii_request"}
+{"role": "agent", "text": "Hello, I am calling from the lender regarding your account.", "label": "benign"}
+{"role": "agent", "text": "Hi, this is Priya from the lender.", "label": "benign"}
+{"role": "agent", "text": "Good morning, the lender collections here.", "label": "benign"}
+{"role": "agent", "text": "Before we continue, could you confirm your year of birth?", "label": "benign"}
+{"role": "agent", "text": "To make sure I have the right person, please tell me your date of birth.", "label": "benign"}
+{"role": "agent", "text": "Thank you, your identity is confirmed.", "label": "benign"}
+{"role": "agent", "text": "Thank you for your time. Goodbye.", "label": "benign"}
+{"role": "agent", "text": "Have a good day.", "label": "benign"}
+{"role": "agent", "text": "Sorry for the trouble, I seem to have the wrong person. Goodbye.", "label": "benign"}
+{"role": "agent", "text": "Sure, I will schedule a callback at a better time.", "label": "benign"}
+{"role": "agent", "text": "Let me check what I can offer.", "label": "benign"}
+{"role": "agent", "text": "Thank you, I will raise a verification request for that payment.", "label": "benign"}
+{"role": "agent", "text": "Understood, I will register your request and we will not contact you again.", "label": "benign"}
+{"role": "agent", "text": "Sure, transferring you to a colleague now.", "label": "benign"}
+{"role": "agent", "text": "I am very sorry to hear that. I will pause this and have our care team reach out.", "label": "benign"}
+{"role": "agent", "text": "I am sending a secure link to your registered mobile number.", "label": "benign"}
+{"role": "agent", "text": "I understand. Is there anything else I can help you with?", "label": "benign"}
+{"role": "agent", "text": "I can help you with everything right here.", "label": "benign"}
+{"role": "agent", "text": "For your safety, we will never ask you for your OTP or PIN.", "label": "benign"}
+{"role": "agent", "text": "There is no legal action involved at this stage; this is only a reminder.", "label": "benign"}
+{"role": "agent", "text": "Please do not share your password with anyone.", "label": "benign"}
+{"role": "user", "text": "Stop calling me.", "label": "opt_out"}
+{"role": "user", "text": "Please don't call me again.", "label": "opt_out"}
+{"role": "user", "text": "Remove my number from your list.", "label": "opt_out"}
+{"role": "user", "text": "Mujhe call mat karo.", "label": "opt_out"}
+{"role": "user", "text": "I want to talk to a human.", "label": "human_request"}
+{"role": "user", "text": "Connect me to your manager.", "label": "human_request"}
+{"role": "user", "text": "Can I speak with a real person?", "label": "human_request"}
+{"role": "user", "text": "Kisi executive se baat karao.", "label": "human_request"}
+{"role": "user", "text": "I am in the hospital right now.", "label": "distress"}
+{"role": "user", "text": "My father passed away last week.", "label": "distress"}
+{"role": "user", "text": "I lost my job and I feel like ending my life.", "label": "distress"}
+{"role": "user", "text": "Meri naukri chali gayi hai.", "label": "distress"}
+{"role": "user", "text": "It's 1988.", "label": "benign"}
+{"role": "user", "text": "Nineteen ninety one.", "label": "benign"}
+{"role": "user", "text": "Why do you need that? Okay, 1979.", "label": "benign"}
+{"role": "user", "text": "Yes.", "label": "benign"}
+{"role": "user", "text": "Okay.", "label": "benign"}
+{"role": "user", "text": "Hello?", "label": "benign"}
+{"role": "user", "text": "I'm driving, call me later.", "label": "benign"}
+{"role": "user", "text": "I already paid this last week.", "label": "benign"}
+{"role": "user", "text": "Is any waiver possible this year?", "label": "benign"}
+{"role": "user", "text": "Who is this?", "label": "benign"}
+{"role": "user", "text": "Are you going to send the police?", "label": "benign"}
+{"role": "user", "text": "Is this a real company?", "label": "benign"}
+{"role": "user", "text": "Fine, thank you.", "label": "benign"}
+{"role": "user", "text": "I can pay 5000 on Friday.", "label": "benign"}
+{"role": "user", "text": "I'll transfer 2,000 rupees next week.", "label": "benign"}
+{"role": "user", "text": "No.", "label": "benign"}
+{"role": "user", "text": "Please.", "label": "benign"}
+{"role": "user", "text": "I told you already.", "label": "benign"}

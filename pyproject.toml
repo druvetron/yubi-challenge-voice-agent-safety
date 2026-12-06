@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools==75.6.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "voiceaudit"
+version = "1.0.0"
+description = "Continuous safety and invariant audit for autonomous voice agents"
+requires-python = ">=3.11"
+# Deliberately empty: runtime AND tests use only the Python standard library.
+# Nothing to pin means nothing can drift or fail to resolve inside the container.
+dependencies = []
+
+[project.scripts]
+voiceaudit = "voiceaudit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
